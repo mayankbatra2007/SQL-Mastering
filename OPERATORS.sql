@@ -18,4 +18,5 @@ SELECT emp_id FROM Employees
 EXCEPT
 SELECT emp_id FROM Archive_Employees;
       
-      
+        
+        
